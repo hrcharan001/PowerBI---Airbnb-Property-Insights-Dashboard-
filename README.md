@@ -1,6 +1,6 @@
 # PowerBI---Airbnb-Property-Insights-Dashboard-
 
-## Project Overview:
+## Project Overview
 This project presents an interactive Power BI dashboard built using Airbnb listing data to analyze property performance, pricing trends, host activity, and customer engagement across different locations and property types.
 
 The dashboard enables users to explore key metrics, property distribution, host performance, and pricing insights to better understand the Airbnb marketplace.
@@ -29,7 +29,7 @@ The dashboard enables users to explore key metrics, property distribution, host 
 - Navigation buttons for Home, Dashboard 1, Dashboard 2, and Conclusion
 - Interactive buttons linking to Website, Reviews, and Support sections
 
-## Key performance metrics displayed using KPI cards:
+## Key performance metrics displayed using KPI cards
 - Total Listings
 - Total Reviews
 - Average Availability
